@@ -1,0 +1,1 @@
+Parses mount points from a TOML config using only POSIX tools and prints filesystem inode usage as Prometheus gauge metrics.
