@@ -1,0 +1,6 @@
+# redis/compose.yml (shade-nomad) - default timeout 5200ms, retries=2
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
